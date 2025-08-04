@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Resume</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="bg-decor"></div>
+<header class="fade-in">
+  <h1>Sai Pavani Mukkamala</h1>
+  <p>Social Media Enthusiast | Content Curator | Digital Communicator</p>
+</header>
+<div class="blobs">
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+</div>
+
+<section class="about fade-in">
+  <h2>About Me</h2>
+  <p>
+    I'm a dynamic and creative student passionate about digital storytelling, branding, and community engagement. With a strong understanding of social platforms and trends, I aim to bring fresh energy to content strategies and audience growth.
+  </p>
+</section>
+
+<section class="experience fade-in">
+  <h2>Experience</h2>
+
+  <div class="job">
+    <h3>Marketing Member - Dhruva Club, VIT-AP</h3>
+    <span>2024 - 2025</span>
+    <p>Pitched a creative event idea for VTAPP (later postponed), which received strong positive feedback and aligned with the club's content strategy and engagement goals.</p>
+  </div>
+
+  <div class="job">
+    <h3>Co-Lead - NGC Club, VIT-AP</h3>
+    <span>2023 - 2025</span>
+    <p>Served as Co-Lead in the Outreach Department, coordinating communication efforts and assisting in organizing selected events.</p>
+  </div>
+</section>
+
+<section class="skills fade-in">
+  <h2>Skills</h2>
+
+  <div class="skill">
+    <p>Content Writing</p>
+    <div class="skill-bar"><div class="skill-level" style="--level: 90%"></div></div>
+  </div>
+
+  <div class="skill">
+    <p>Photo Editing</p>
+    <div class="skill-bar"><div class="skill-level" style="--level: 80%"></div></div>
+  </div>
+
+  <div class="skill">
+    <p>Video Editing</p>
+    <div class="skill-bar"><div class="skill-level" style="--level: 60%"></div></div>
+  </div>
+
+  <div class="skill">
+    <p>Communication & Collaboration</p>
+    <div class="skill-bar"><div class="skill-level" style="--level: 95%"></div></div>
+  </div>
+
+  <div class="skill">
+    <p>Canva Design</p>
+    <div class="skill-bar"><div class="skill-level" style="--level: 80%"></div></div>
+  </div>
+</section>
+
+<footer class="fade-in">
+  <h2>Contact</h2>
+  <p>Email: pavanimukkamala06@gmail.com</p>
+  <p>Email: pavani.23bce9863@vitapstudent.ac.in</p>
+
+  <div class="socials">
+    <a href="https://www.instagram.com/_pavani_mukkamala?igsh=NWttMTFobjJ0Nmlr">
+      <img src="instagramimg.png" alt="Instagram" />
+    </a>
+    <a href="https://www.linkedin.com/in/sai-pavani-mukkamala-291a6b291">
+      <img src="linkedinimg.png" alt="LinkedIn" />
+    </a>
+  </div>
+</footer>
+
+<script>
+  // Fade-in animation on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add('visible');
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
